@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Jackson Electronics - Registration Form</title>
+  <style>
+    body {
+        font-family: Times New Roman;
+        padding: 20px;
+    }
+
+    .hop {
+        width: 800px;
+        margin: auto;
+        background-color: #add8e6;
+        padding: 20px 30px 30px 30px;
+        border: none;
+        box-sizing: border-box;
+    }
+
+    .table {
+        width: 40%;
+        height:40%;
+        margin: auto;
+        background-color: #33FFFF;
+        text-align: center;
+        border-radius: 8px;
+        color: black;
+        padding: 10px 0;
+        font-weight: bold;
+        font-size: 20px;
+        border: 2px solid black;
+        position: relative;
+    }
+
+    label {
+        display: inline-block;
+        width: 120px;
+        margin-bottom: 5px;
+        vertical-align: top;
+    }
+
+    input[type="text"],
+    select {
+        width: 140px;
+        padding: 3px;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+
+    .form {
+        margin-bottom: 12px;
+        line-height: 1.6;
+    }
+
+    .usedfor-row {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        flex-wrap: nowrap;
+        margin-bottom: 12px;
+    }
+
+    .usedfor-row > label {
+        width: 150px;
+        flex-shrink: 0;
+        margin-top: 4px;
+    }
+
+    .radiocheck-container {
+        display: flex;
+        gap: 70px;
+        align-items: flex-start;
+        flex-wrap: nowrap;
+    }
+
+    .column {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        min-width: 140px;
+    }
+
+    .column label {
+        white-space: nowrap;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 14px;
+    }
+
+    .comment-row {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .comment-row label {
+        width: 150px;
+        margin-top: 6px;
+        flex-shrink: 0;
+    }
+
+    textarea.comment-box {
+        flex: 1;
+        height: 100px;
+        resize: none;
+        font-family: Times New Roman;
+        font-size: 14px;
+        padding: 5px;
+        box-sizing: border-box;
+        border: 1px solid #999;
+        border-radius: 3px;
+    }
+
+    .button-row {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 6px 14px;
+        margin: 0 8px;
+        border: 1px solid #666;
+        border-radius: 4px;
+        cursor: pointer;
+        background-color: #eee;
+        transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+        background-color: #ccc;
+    }
+
+    hr {
+        border: none;
+        border-top: 3px solid rgb(100, 99, 99);
+        margin: 15px 0;
+    }
+
+    .table .logo-left {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+    }
+
+    .table img {
+        height: 30px;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="hop">
+    <div class="table">
+        <div class = "logo-left">
+            <img src = "sam.png"></img>
+        </div>
+        Jackson
+        <hr>
+         Electronics
+    </div>
+
+    <h2 style="text-align:center; margin-bottom:30px;">Registration Form</h2>
+    <p style="text-align:center; margin-bottom: 30px; font-style: italic; font-size: 14px;">
+      Register your Jackson Electronics product here
+    </p>
+
+    <div class="form">
+      <label>First Name:</label>
+      <input type="text" style = "width: 130px" name="FirstName" />
+      <label>Last Name:</label>
+      <input type="text" style = "width: 130px" name="LastName" />
+    </div>
+
+    <div class="form">
+      <label>Address #1:</label>
+      <input type="text" style = "width: 180px" name="Address#1" />
+      <label>Address #2:</label>
+      <input type="text" style = "width: 180px" name="Address#2" />
+    </div>
+
+    <div class="form">
+      <label>City:</label>
+      <input type="text" style = "width: 150px" name="City" />
+      <label>State:</label>
+      <input type="text" style = "width: 60px" name="State" />
+      <label>Zip:</label>
+      <input type="text" style = "width: 80px" name="zip" />
+    </div>
+
+    <div class="form">
+      <label>Country:</label>
+      <input type="text" style = "width: 150px" value="United States" name="country" />
+      <hr />
+    </div>
+
+    <div class="form">
+      <label>Product:</label>
+      <select>
+        <option>ScanMaster</option>
+      </select>
+    </div>
+
+    <div class="form">
+      <label>Date Purchased:</label>
+      <input type="text" style = "width: 150px" name="datepurchase" />
+    </div>
+
+    <div class="form">
+      <label>Serial #:</label>
+      <input type="text" style = "width: 150px" name="serial#" />
+    </div>
+
+    <div class="form usedfor-row">
+      <label>Used for:</label>
+      <div class="radiocheck-container">
+        <div class="column">
+          <label><input type="radio" name="used" /> Home</label>
+          <label><input type="radio" name="used" /> Business</label>
+          <label><input type="radio" name="used" /> Government</label>
+        </div>
+        <div class="column">
+          <label><input type="radio" name="used" /> Educational Institution</label>
+          <label><input type="radio" name="used" /> Other</label>
+        </div>
+      </div>
+    </div>
+
+    <div class="form usedfor-row">
+      <label>System (check all that apply):</label>
+      <div class="radiocheck-container">
+        <div class="column">
+          <label><input type="checkbox" name="system" /> Windows</label>
+          <label><input type="checkbox" name="system" /> Macintosh</label>
+        </div>
+        <div class="column">
+          <label><input type="checkbox" name="system" /> UNIX</label>
+          <label><input type="checkbox" name="system" /> Other</label>
+        </div>
+      </div>
+    </div>
+
+    <div class="form comment-row">
+      <label>Comments?:</label>
+      <textarea class="comment-box" name="comments"></textarea>
+    </div>
+
+    <div class="button-row">
+      <button type="submit">Click to register</button>
+      <button type="reset">Click to cancel</button>
+    </div>
+  </div>
+</body>
+</html>
